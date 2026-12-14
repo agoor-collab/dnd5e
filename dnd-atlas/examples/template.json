@@ -1,0 +1,102 @@
+{
+  "schemaVersion": "1.0",
+  "id": "c_ad8d021c-7ce3-4d3f-ac34-95ef7b12574d",
+  "name": "",
+  "avatar": "",
+  "description": "",
+  "race": "",
+  "subrace": "",
+  "class": "",
+  "subclass": "",
+  "level": 1,
+  "alignment": "",
+  "background": "",
+  "experience": 0,
+  "stats": {
+    "str": 10,
+    "dex": 10,
+    "con": 10,
+    "int": 10,
+    "wis": 10,
+    "cha": 10
+  },
+  "saves": {
+    "str": false,
+    "dex": false,
+    "con": false,
+    "int": false,
+    "wis": false,
+    "cha": false
+  },
+  "skills": {
+    "acrobatics": "none",
+    "animalHandling": "none",
+    "arcana": "none",
+    "athletics": "none",
+    "deception": "none",
+    "history": "none",
+    "insight": "none",
+    "intimidation": "none",
+    "investigation": "none",
+    "medicine": "none",
+    "nature": "none",
+    "perception": "none",
+    "performance": "none",
+    "persuasion": "none",
+    "religion": "none",
+    "sleightOfHand": "none",
+    "stealth": "none",
+    "survival": "none"
+  },
+  "combat": {
+    "armorType": "none",
+    "baseAC": 10,
+    "shield": false,
+    "acBonus": 0,
+    "acOverride": null,
+    "hpMax": 1,
+    "hpCurrent": 1,
+    "hpTemp": 0,
+    "hpOverride": null,
+    "hitDie": {
+      "sides": 8
+    },
+    "speed": 30,
+    "initiativeBonus": 0,
+    "initiativeOverride": null,
+    "spellAbility": "",
+    "attacks": [],
+    "conditions": [],
+    "notes": ""
+  },
+  "abilities": [],
+  "spells": [],
+  "inventory": [],
+  "currency": {
+    "pp": 0,
+    "gp": 0,
+    "ep": 0,
+    "sp": 0,
+    "cp": 0
+  },
+  "traits": {
+    "personality": "",
+    "ideals": "",
+    "bonds": "",
+    "flaws": ""
+  },
+  "appearance": {
+    "age": "",
+    "height": "",
+    "weight": "",
+    "eyes": "",
+    "hair": "",
+    "skin": "",
+    "description": ""
+  },
+  "backstory": "",
+  "gmNotes": "",
+  "published": false,
+  "createdAt": "2026-12-11T20:27:32.009Z",
+  "updatedAt": "2026-12-11T20:27:32.010Z"
+}

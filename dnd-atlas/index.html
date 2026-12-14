@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Кодекс героев — одностраничный каталог персонажей D&D 5e с админкой, автоподсчётом и импортом JSON.">
+  <meta name="theme-color" content="#0b0910">
+  <title>Кодекс героев — персонажи D&D 5e</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Spectral:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' rx='5' fill='%230b0910'/%3E%3Cpath d='M12 4v4M12 16v4M4 12h4M16 12h4M7 7l2.5 2.5M14.5 14.5 17 17M17 7l-2.5 2.5M9.5 14.5 7 17' stroke='%23d9b877' stroke-width='1.6' stroke-linecap='round'/%3E%3C/svg%3E">
+</head>
+<body data-mode="public">
+  <header id="site-header" class="site-header"></header>
+
+  <main id="view" class="view"></main>
+
+  <footer class="site-footer">
+    <span>Кодекс героев · справочный лист персонажа D&amp;D 5e</span>
+    <span class="dim">Данные хранятся локально в вашем браузере</span>
+  </footer>
+
+  <div id="toasts" class="toasts" aria-live="polite"></div>
+  <div id="modal-root"></div>
+
+  <noscript>
+    <p style="padding:24px;color:#efe7d7;background:#17131f">Для работы «Кодекса героев» нужен JavaScript.</p>
+  </noscript>
+
+  <script src="js/rules.js"></script>
+  <script src="js/schema.js"></script>
+  <script src="js/catalog.js"></script>
+  <script src="js/auth.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/state.js"></script>
+  <script src="js/seed.js"></script>
+  <script src="js/importexport.js"></script>
+  <script src="js/view-public.js"></script>
+  <script src="js/view-editor.js"></script>
+  <script src="js/view-admin.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

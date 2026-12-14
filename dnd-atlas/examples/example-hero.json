@@ -1,0 +1,186 @@
+{
+  "schemaVersion": "1.0",
+  "id": "c_dc2cab08-9db0-4216-94f9-bd9bc3ee3355",
+  "name": "Пример для импорта",
+  "avatar": "",
+  "description": "Проводник Серебряного бора. Читает сломанные ветви, как другие читают письма.",
+  "race": "Эльф",
+  "subrace": "Лесной эльф",
+  "class": "Следопыт",
+  "subclass": "Охотник",
+  "level": 5,
+  "alignment": "Нейтральный добрый",
+  "background": "Чужеземец",
+  "experience": 6500,
+  "stats": {
+    "str": 12,
+    "dex": 18,
+    "con": 14,
+    "int": 10,
+    "wis": 16,
+    "cha": 8
+  },
+  "saves": {
+    "str": true,
+    "dex": true,
+    "con": false,
+    "int": false,
+    "wis": false,
+    "cha": false
+  },
+  "skills": {
+    "acrobatics": "none",
+    "animalHandling": "proficient",
+    "arcana": "none",
+    "athletics": "none",
+    "deception": "none",
+    "history": "none",
+    "insight": "none",
+    "intimidation": "none",
+    "investigation": "none",
+    "medicine": "none",
+    "nature": "proficient",
+    "perception": "proficient",
+    "performance": "none",
+    "persuasion": "none",
+    "religion": "none",
+    "sleightOfHand": "none",
+    "stealth": "proficient",
+    "survival": "proficient"
+  },
+  "combat": {
+    "armorType": "light",
+    "baseAC": 12,
+    "shield": false,
+    "acBonus": 0,
+    "acOverride": null,
+    "hpMax": 44,
+    "hpCurrent": 44,
+    "hpTemp": 0,
+    "hpOverride": null,
+    "hitDie": {
+      "sides": 10
+    },
+    "speed": 35,
+    "initiativeBonus": 0,
+    "initiativeOverride": null,
+    "spellAbility": "wis",
+    "attacks": [
+      {
+        "name": "Тисовый лук",
+        "ability": "dex",
+        "proficient": true,
+        "damageDice": "1d8",
+        "damageBonus": 0,
+        "description": "Дальнобойное, 45/180 м."
+      },
+      {
+        "name": "Короткий меч",
+        "ability": "dex",
+        "proficient": true,
+        "damageDice": "1d6",
+        "damageBonus": 0,
+        "description": "Лёгкое оружие."
+      }
+    ],
+    "conditions": [],
+    "notes": ""
+  },
+  "abilities": [
+    {
+      "name": "Знаток лесных троп",
+      "source": "Класс",
+      "usage": "постоянно",
+      "description": "Удвоенный бонус мастерства к проверкам следов и природы в родных местах."
+    },
+    {
+      "name": "Обострённые чувства",
+      "source": "Раса",
+      "usage": "постоянно",
+      "description": "Владение навыком Внимательность."
+    },
+    {
+      "name": "Тёмное зрение",
+      "source": "Раса",
+      "usage": "постоянно",
+      "description": "Видит в темноте на 18 метров."
+    },
+    {
+      "name": "Точный взгляд",
+      "source": "Класс",
+      "usage": "постоянно",
+      "description": "Бонус +2 к первой атаке в свой ход."
+    }
+  ],
+  "spells": [
+    {
+      "name": "Следопытская метка",
+      "level": 1,
+      "school": "Прорицание",
+      "prepared": true,
+      "description": "+1d6 к урону по помеченной цели, лучше её находите."
+    },
+    {
+      "name": "Защитная стрела",
+      "level": 1,
+      "school": "Ограждение",
+      "prepared": true,
+      "description": "Реакция: снижает урон от атаки на 1d10 + мод Мудрости."
+    }
+  ],
+  "inventory": [
+    {
+      "name": "Тисовый лук",
+      "quantity": 1,
+      "equipped": true,
+      "weightLb": 2,
+      "description": "На рукояти вырезаны инициалы проводников."
+    },
+    {
+      "name": "Колчан со стрелами",
+      "quantity": 1,
+      "equipped": true,
+      "weightLb": 1,
+      "description": "20 стрел."
+    },
+    {
+      "name": "Плащ путешественника",
+      "quantity": 1,
+      "equipped": true,
+      "weightLb": 3
+    },
+    {
+      "name": "Набор путешественника",
+      "quantity": 1,
+      "equipped": false,
+      "weightLb": 6
+    }
+  ],
+  "currency": {
+    "pp": 0,
+    "gp": 32,
+    "ep": 0,
+    "sp": 14,
+    "cp": 5
+  },
+  "traits": {
+    "personality": "Перед незнакомой тропой всегда снимает перчатку и касается земли.",
+    "ideals": "Каждая дорога заслуживает быть пройденной до конца.",
+    "bonds": "Серебряный бор — мой дом, и я вернусь, когда закончу дело.",
+    "flaws": "Не доверяет тем, кто не смотрит под ноги."
+  },
+  "appearance": {
+    "age": "127",
+    "height": "1,78 м",
+    "weight": "63 кг",
+    "eyes": "зелёные",
+    "hair": "каштановые",
+    "skin": "светлая",
+    "description": "По краю дорожного плаща вышиты листья ольхи. На плече — лук из гнутого тиса."
+  },
+  "backstory": "Когда исчезла тропа к зимнему лагерю, Эйрен первым услышал под снегом плеск реки. С тех пор он наносит на карты не дороги, а места, где стоит остановиться и прислушаться.",
+  "gmNotes": "",
+  "published": false,
+  "createdAt": "2026-12-11T20:27:32.011Z",
+  "updatedAt": "2026-12-11T20:27:32.012Z"
+}
